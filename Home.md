@@ -1,1 +1,1 @@
-# Bienvenidos a la Wiki de nuestro proyecto !
+# Bienvenid@s a la Wiki de nuestro proyecto !
