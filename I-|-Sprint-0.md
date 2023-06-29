@@ -13,5 +13,6 @@ La reunión se llevó a cabo en un servidor de Discord.
  - Se plantearon ideas para el diseño UI.
  - Definimos los tipos de usuario que tendremos.
  - Especificamos qué recursos técnicos usaremos.
+ - Se plantearon tareas y fecha para la próxima reunión.
 
 La reunión se llevó a cabo en un servidor de Discord.
