@@ -1,4 +1,4 @@
-#  **Primer Encuentro Viernes 23-06-23**
+#  **Primer encuentro Viernes 23-06-23**
 
  - Planteamos ideas para elegir un proyecto en base a propósito y uso.
  - Definimos la plataforma de gestión que usaremos para asignar y dividir tareas.
