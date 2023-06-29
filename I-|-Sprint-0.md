@@ -6,7 +6,7 @@
 
 La reunión se llevó a cabo en un servidor de Discord.
 
-#  **Segundo encuentro Encuentro Jueves 29-06-23**
+#  **Segundo encuentro Jueves 29-06-23**
 
  - Definimos el proyecto a desarrollar.
  - Comenzamos a diagramar el mapa de sitio.
