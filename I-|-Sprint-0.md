@@ -28,3 +28,5 @@ La reunión se llevó a cabo en un servidor de Discord.
  - Se plantearon tareas y fecha para la próxima reunión.
  
 La reunión se llevó a cabo en un servidor de Discord.
+
+# [Restrospective](https://easyretro.io/publicboard/npLLSrEOQMbtYwQpVq5mmwv9DcE2/3e028957-e7b9-45f6-9f5d-cff24d4e8566)
