@@ -29,4 +29,4 @@ La reunión se llevó a cabo en un servidor de Discord.
  
 La reunión se llevó a cabo en un servidor de Discord.
 
-# [Restrospective](https://easyretro.io/publicboard/npLLSrEOQMbtYwQpVq5mmwv9DcE2/3e028957-e7b9-45f6-9f5d-cff24d4e8566)
+# [Restrospective](https://drive.google.com/drive/folders/1XrXs39-MtLh9BmobbwEsGWm_ay19UrLI)
