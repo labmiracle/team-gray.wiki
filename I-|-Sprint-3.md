@@ -12,3 +12,5 @@ La reunión se llevó a cabo en un servidor de Discord.
  - Planteamos funcionalidades nuevas que podría tener el proyecto y lo dejamos asentado en la documentación como posibles requisitos a futuro. 
 
 La reunión se llevó a cabo en un canal de Microsoft Team.
+
+# [Restrospective](https://drive.google.com/drive/folders/1XrXs39-MtLh9BmobbwEsGWm_ay19UrLI)
