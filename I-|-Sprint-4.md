@@ -20,3 +20,11 @@ La reunión se llevó a cabo en un servidor de Discord.
  - Planteamos las tareas ha realizar para continuar con las implementaciones pendientes. Entre las cuales priorizamos: en backend, crear los endpoints para login y registro y aplicar jwt; en frontend aplicar interceptores para hacer los pedidos al servicio.
 
 La reunión se llevó a cabo en un servidor de Discord.
+
+#  **Cuarto encuentro Lunes 14-08-23**
+
+ - Probamos el endpoint de registro para professional_user.
+ - Revisamos la librería de https://github.com/MiracleDevs/Paradigm.Web.Fetch para implementarla en frontend.
+ - Planteamos dudas y posibles soluciones respecto al envío de datos a través de formularios usando react-form.
+
+La reunión se llevó a cabo en un servidor de Discord.
